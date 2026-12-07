@@ -11,22 +11,22 @@ RUN apk add --no-cache gettext
 ARG LICENSE_KEY
 ARG PLUGIN_LIST=" \
 AdvertisingConversionExport:5.4.4 \
-BotTracker:5.2.18 \
+BotTracker:5.2.20 \
 CustomAlerts:5.3.3 \
 CustomReports:5.6.4 \
 CustomVariables:5.0.6 \
-FormAnalytics:5.4.3 \
+FormAnalytics:5.4.4 \
 HeatmapSessionRecording:5.7.6 \
 InvalidateReports:5.0.2 \
 JsTrackerCustom:5.0.4 \
 LogViewer:5.0.6 \
 MarketingCampaignsReporting:5.2.3 \
 McpServer:5.1.2 \
-OAuth2:5.4.0 \
-SearchEngineKeywordsPerformance:5.2.7 \
-Slack:5.1.0 \
-TasksTimetable:5.0.2 \
-TrackingSpamPrevention:5.2.1 \
+OAuth2:5.4.2 \
+SearchEngineKeywordsPerformance:5.2.8 \
+Slack:5.1.2 \
+TasksTimetable:5.0.3 \
+TrackingSpamPrevention:5.2.3 \
 "
 
 WORKDIR /usr/src/matomo-plugins
