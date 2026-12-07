@@ -33,7 +33,7 @@ trusted_hosts[] = "${MATOMO_TRUSTED_HOST_0}"
 trusted_hosts[] = "${MATOMO_TRUSTED_HOST_1}"
 trusted_hosts[] = "${MATOMO_TRUSTED_HOST_2}"
 trusted_hosts[] = "${MATOMO_TRUSTED_HOST_3}"
-salt = "4325a52bf1bc4bad5ed57c76d13aed56"
+salt = "${MATOMO_GENERAL_SALT}"
 proxy_client_headers[] = "${MATOMO_PROXY_CLIENT_HEADER_0}"
 proxy_client_headers[] = "${MATOMO_PROXY_CLIENT_HEADER_1}"
 proxy_client_headers[] = "${MATOMO_PROXY_CLIENT_HEADER_2}"
@@ -104,6 +104,27 @@ datatable_archiving_maximum_rows_custom_reports_dimensions_2 = 500
 datatable_archiving_maximum_rows_subtable_custom_reports_dimensions_2 = 100
 datatable_archiving_maximum_rows_custom_reports_dimensions_3 = 500
 datatable_archiving_maximum_rows_subtable_custom_reports_dimensions_3 = 100
+
+[AdvertisingConversionExport]
+salt = "${MATOMO_ADVERTISINGCONVERSIONEXPORT_SALT}"
+
+[FormAnalytics]
+max_no_of_form_requests_allowed = 500
+max_no_of_form_submission_requests_allowed = 500
+max_no_of_form_fields_allowed = 2000
+
+[HeatmapSessionRecording]
+add_tracking_code_only_when_needed = 1
+session_recording_sample_limits = "50,100,250,500,1000,2000,5000"
+load_css_from_db = 1
+max_time_allowed_on_page_column_limit = "9.2233720368548E+18"
+default_heatmap_width = 1920
+
+[SearchEngineKeywordsPerformance]
+encryption_key = "${MATOMO_SEARCHENGINEKEYWORDSPERFORMANCE_KEY}"
+
+[TrackingSpamPrevention]
+block_cloud_sync_throw_exception_on_error = 0
 
 [mail]
 transport = "smtp"
