@@ -2,25 +2,27 @@
 ; file automatically generated or modified by Matomo; you can manually override the default values in global.ini.php by redefining them in this file.
 [database]
 host = "${MATOMO_DATABASE_HOST}"
-username = "${MATOMO_DATABASE_NAME}"
+username = "${MATOMO_DATABASE_USER}"
 password = "${MATOMO_DATABASE_PASSWORD}"
 dbname = "${MATOMO_DATABASE_NAME}"
 enable_ssl = ${MATOMO_ENABLE_DATABASE_SSL}
 ssl_ca = "${MATOMO_DATABASE_SSL_CA_FILE}"
 ssl_cert = "${MATOMO_DATABASE_SSL_CERT_FILE}"
 ssl_key = "${MATOMO_DATABASE_SSL_KEY_FILE}"
+ssl_no_verify = ${MATOMO_NO_VERIFY_DATABASE_SSL}
 charset = "utf8mb4"
 collation = "utf8mb4_0900_ai_ci"
 
 [database_reader]
 host = "${MATOMO_DATABASE_READER_HOST}"
-username = "${MATOMO_DATABASE_NAME}"
+username = "${MATOMO_DATABASE_USER}"
 password = "${MATOMO_DATABASE_PASSWORD}"
 dbname = "${MATOMO_DATABASE_NAME}"
 enable_ssl = ${MATOMO_ENABLE_DATABASE_SSL}
 ssl_ca = "${MATOMO_DATABASE_SSL_CA_FILE}"
 ssl_cert = "${MATOMO_DATABASE_SSL_CERT_FILE}"
 ssl_key = "${MATOMO_DATABASE_SSL_KEY_FILE}"
+ssl_no_verify = ${MATOMO_NO_VERIFY_DATABASE_SSL}
 charset = "utf8mb4"
 collation = "utf8mb4_0900_ai_ci"
 
