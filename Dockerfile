@@ -12,21 +12,21 @@ ARG LICENSE_KEY
 ARG PLUGIN_LIST=" \
 AdvertisingConversionExport:5.4.6 \
 BotTracker:5.2.20 \
-CustomAlerts:5.3.5 \
+CustomAlerts:5.3.6 \
 CustomReports:5.6.5 \
 CustomVariables:5.0.6 \
-FormAnalytics:5.4.4 \
-HeatmapSessionRecording:5.7.7 \
+FormAnalytics:5.4.5 \
+HeatmapSessionRecording:5.7.8 \
 InvalidateReports:5.0.2 \
 JsTrackerCustom:5.0.4 \
 LogViewer:5.0.6 \
 MarketingCampaignsReporting:5.2.4 \
 McpServer:5.1.2 \
-OAuth2:5.4.2 \
-SearchEngineKeywordsPerformance:5.2.8 \
+OAuth2:5.4.3 \
+SearchEngineKeywordsPerformance:5.2.9 \
 Slack:5.1.2 \
 TasksTimetable:5.0.3 \
-TrackingSpamPrevention:5.2.3 \
+TrackingSpamPrevention:5.2.4 \
 "
 
 WORKDIR /usr/src/matomo-plugins
