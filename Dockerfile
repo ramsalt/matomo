@@ -1,5 +1,5 @@
-ARG MATOMO_VERSION="5.14"
-ARG WODBY_TAG="r29"
+ARG MATOMO_VERSION="6.0"
+ARG WODBY_TAG="r33"
 
 FROM wodby/matomo:${MATOMO_VERSION}-${WODBY_TAG}
 
@@ -10,23 +10,22 @@ RUN apk add --no-cache gettext
 
 ARG LICENSE_KEY
 ARG PLUGIN_LIST=" \
-AdvertisingConversionExport:5.4.6 \
-BotTracker:5.2.20 \
-CustomAlerts:5.3.5 \
-CustomReports:5.6.5 \
-CustomVariables:5.0.6 \
-FormAnalytics:5.4.4 \
-HeatmapSessionRecording:5.7.7 \
-InvalidateReports:5.0.2 \
-JsTrackerCustom:5.0.4 \
-LogViewer:5.0.6 \
-MarketingCampaignsReporting:5.2.4 \
-McpServer:5.1.2 \
-OAuth2:5.4.2 \
-SearchEngineKeywordsPerformance:5.2.8 \
-Slack:5.1.2 \
-TasksTimetable:5.0.3 \
-TrackingSpamPrevention:5.2.3 \
+AdvertisingConversionExport:6.0.9 \
+BotTracker:6.0.0 \
+CustomAlerts:6.0.7 \
+CustomReports:6.2.4 \
+CustomVariables:6.0.5 \
+FormAnalytics:6.0.12 \
+HeatmapSessionRecording:6.0.13 \
+InvalidateReports:6.0.0 \
+JsTrackerCustom:6.0.7 \
+LogViewer:6.0.7 \
+MarketingCampaignsReporting:6.1.4 \
+McpServer:6.1.0 \
+OAuth2:6.1.4 \
+SearchEngineKeywordsPerformance:6.0.14 \
+Slack:6.0.7 \
+TasksTimetable:6.0.4 \
 "
 
 WORKDIR /usr/src/matomo-plugins
